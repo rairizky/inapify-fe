@@ -9,9 +9,16 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@hookform/resolvers": "^5.2.1",
+    "@tailwindcss/forms": "^0.5.10",
+    "clsx": "^2.1.1",
     "react": "^18",
     "react-dom": "^18",
-    "next": "13.5.11"
+    "next": "13.5.11",
+    "react-hook-form": "^7.62.0",
+    "react-icons": "^5.5.0",
+    "sass": "^1.90.0",
+    "yup": "^1.7.0"
   },
   "devDependencies": {
     "typescript": "^5",
@@ -25,3 +32,4 @@
     "eslint-config-next": "13.5.11"
   }
 }
+
