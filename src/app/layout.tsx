@@ -1,10 +1,11 @@
 import { Poppins } from "next/font/google";
 
 import "./globals.scss";
+import { Layout } from "@/component";
 
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800"],
   variable: "--font-poppins",
 });
 
@@ -19,7 +20,7 @@ export default function RootLayout({
         cz-shortcut-listen="true"
         className={`${poppins.variable} antialiased font-poppins`}
       >
-        {children}
+        <Layout.MainLayout>{children}</Layout.MainLayout>
       </body>
     </html>
   );
